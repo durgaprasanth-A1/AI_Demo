@@ -1,0 +1,145 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Login — Vaulted</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@300;400;600&family=DM+Mono:wght@300;400&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="../static/style.css" />
+  </head>
+  <body>
+    <div class="bg-grid"></div>
+    <div class="bg-glow"></div>
+
+    <div class="page-wrapper">
+      <!-- Left decorative panel -->
+      <aside class="side-panel">
+        <div class="side-copy">
+          <h1 class="side-heading">Automated<br />Code<br />Review</h1>
+          <p class="side-sub">
+            An AI code reviewer that automates code review for the
+            identification of potential bugs and security vulnerabilities.
+          </p>
+        </div>
+      </aside>
+
+      <!-- Right form panel -->
+      <main class="form-panel">
+        <div class="form-card">
+          <div class="form-header">
+            <h2 class="form-title">Sign in to your account</h2>
+          </div>
+
+          <form id="login-form" novalidate>
+            <div class="field-group">
+              <label for="email">Email address</label>
+              <div class="input-wrapper">
+                <input
+                  type="email"
+                  id="email"
+                  name="email"
+                  placeholder="you@example.com"
+                  autocomplete="email"
+                />
+                <span class="input-icon">
+                  <svg
+                    width="15"
+                    height="15"
+                    viewBox="0 0 24 24"
+                    fill="none"
+                    stroke="currentColor"
+                    stroke-width="1.5"
+                  >
+                    <rect x="2" y="4" width="20" height="16" rx="2" />
+                    <path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7" />
+                  </svg>
+                </span>
+              </div>
+              <span class="field-error" id="email-error"></span>
+            </div>
+
+            <div class="field-group">
+              <label for="password">
+                Password
+                <a href="#" class="forgot-link" id="btn-forgot"
+                  >Forgot password?</a
+                >
+              </label>
+              <div class="input-wrapper">
+                <input
+                  type="password"
+                  id="password"
+                  name="password"
+                  placeholder="••••••••"
+                  autocomplete="current-password"
+                />
+                <button
+                  type="button"
+                  class="toggle-pw"
+                  id="toggle-pw"
+                  aria-label="Toggle password"
+                >
+                  <svg
+                    class="eye-open"
+                    width="15"
+                    height="15"
+                    viewBox="0 0 24 24"
+                    fill="none"
+                    stroke="currentColor"
+                    stroke-width="1.5"
+                  >
+                    <path d="M2 12s3-7 10-7 10 7 10 7-3 7-10 7-10-7-10-7z" />
+                    <circle cx="12" cy="12" r="3" />
+                  </svg>
+                  <svg
+                    class="eye-closed"
+                    width="15"
+                    height="15"
+                    viewBox="0 0 24 24"
+                    fill="none"
+                    stroke="currentColor"
+                    stroke-width="1.5"
+                    style="display: none"
+                  >
+                    <path
+                      d="M17.94 17.94A10.07 10.07 0 0 1 12 20c-7 0-11-8-11-8a18.45 18.45 0 0 1 5.06-5.94M9.9 4.24A9.12 9.12 0 0 1 12 4c7 0 11 8 11 8a18.5 18.5 0 0 1-2.16 3.19m-6.72-1.07a3 3 0 1 1-4.24-4.24"
+                    />
+                    <line x1="1" y1="1" x2="23" y2="23" />
+                  </svg>
+                </button>
+              </div>
+              <span class="field-error" id="password-error"></span>
+            </div>
+
+            <div class="options-row">
+              <label class="checkbox-label">
+                <input type="checkbox" id="remember" name="remember" />
+                <span class="checkbox-custom"></span>
+                Remember me for 30 days
+              </label>
+            </div>
+
+            <button type="submit" class="btn-primary" id="btn-login">
+              <span class="btn-text">Sign in</span>
+              <span class="btn-loader"></span>
+            </button>
+          </form>
+
+          <p class="signup-prompt">
+            Don't have an account?
+            <a href="#" id="btn-signup">Create one free →</a>
+          </p>
+
+          <div class="toast" id="toast" role="alert" aria-live="polite"></div>
+        </div>
+      </main>
+    </div>
+
+    <script src="../static/script.js"></script>
+  </body>
+</html>
